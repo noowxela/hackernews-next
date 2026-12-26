@@ -1,0 +1,23 @@
+{
+  "app": "hackernews-next",
+  "defaultPort": 4713,
+  "cwd": ".",
+  "build": [
+    "bash",
+    "-c",
+    "[ -d node_modules ] || npm ci --no-audit --no-fund; npm run build"
+  ],
+  "serve": [
+    "npx",
+    "next",
+    "start",
+    "--hostname",
+    "127.0.0.1",
+    "--port",
+    "{port}"
+  ],
+  "basePath": "/",
+  "readyPath": "/",
+  "readyIncludes": "Hacker Next",
+  "env": {}
+}
